@@ -17,6 +17,18 @@ Comprehensive investment analysis for evaluating real estate and business deals.
 **How to Use:**
 See the [Investment Analyzer README](./investment-analyzer/README.md) for detailed instructions
 
+### [AI Survival Analyzer](./ai-survival-analyzer)
+
+Estimates a company's odds of surviving a 10x-better-AI world.
+
+**Features:**
+- Score a company on 10 weighted factors
+- Get a survival probability split across four outcomes
+- Get a recommended strategy with milestones and signposts
+
+**How to Use:**
+See the [AI Survival Analyzer README](./ai-survival-analyzer/README.md) for detailed instructions
+
 ---
 
 ## Installation
@@ -38,4 +50,4 @@ To add a new skill to this collection:
 
 ---
 
-*Last updated: March 2026*
+*Last updated: December 2026*
